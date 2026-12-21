@@ -7,10 +7,10 @@ const galleryPrint = {
 const placeholderPhotos = (...ratios) => ratios.map((cropRatio) => ({ ...galleryPrint, cropRatio }));
 
 export const exhibits = [
-  { title: 'High Country', side: 1, photos: placeholderPhotos(1.7, .75, 1) },
-  { title: 'Open Land', side: -1, photos: placeholderPhotos(1.5, .8) },
-  { title: 'After Hours', side: 1, photos: placeholderPhotos(1.7, .75, 1, 1.5, .85) },
-  { title: 'Low Tide', side: -1, photos: placeholderPhotos(.75, 1.65, 1.3, 1) },
+  { title: 'example 1', side: 1, photos: placeholderPhotos(1.7, .75, 1) },
+  { title: 'example 2', side: -1, photos: placeholderPhotos(1.5, .8) },
+  { title: 'example 3', side: 1, photos: placeholderPhotos(1.7, .75, 1, 1.5, .85) },
+  { title: 'example 4', side: -1, photos: placeholderPhotos(.75, 1.65, 1.3, 1) },
 ];
 
 export const photoUrl = ({ file }) => import.meta.env.BASE_URL + 'photos/' + file;
